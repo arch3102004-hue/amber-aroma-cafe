@@ -1,0 +1,7 @@
+{
+  "name": "Amber & Aroma Cafe",
+  "description": "A premium, responsive cafe website for Amber & Aroma featuring best-seller menus, full menu views, a review system, and Indian-localized content.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
